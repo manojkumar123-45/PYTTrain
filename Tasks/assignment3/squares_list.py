@@ -1,0 +1,7 @@
+"""Build a list of squares using a for loop."""
+
+squares = []
+for number in range(1, 6):
+    squares.append(number ** 2)
+
+print(squares)
